@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Superseded document.** This text is from May 2025 and is no longer in force. The current texts are the [Terms of Use](https://mhott.com/en/terms-of-use/) and the [Privacy Policy](https://mhott.com/en/privacy-policy/).
+
 # Terms of Use and Privacy Policy for mhoAI
 **Last updated:** May 19, 2025
 
