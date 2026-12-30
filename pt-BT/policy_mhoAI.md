@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Documento substituído.** Este texto é de maio de 2025 e não vale mais. Os textos atuais são os [Termos de Uso](https://mhott.com/termos-de-uso/) e a [Política de Privacidade](https://mhott.com/politica-de-privacidade/).
+
 # Termos de Uso e Política de Privacidade do mhoAI
 **Última atualização:** 19 de maio de 2025
 
